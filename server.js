@@ -8,6 +8,10 @@ const API_URL = process.env.API_URL || ""; // use relative paths on Vercel
 
 app.use(express.static("public"));
 
+// Configure EJS view engine
+app.set("view engine", "ejs");
+app.set("views", "views");
+
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(bodyParser.json());
 
